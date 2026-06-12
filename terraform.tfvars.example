@@ -1,0 +1,2 @@
+subscription_id = "your-azure-subscription-id"
+admin_password  = "CHANGE_ME_use_a_strong_password"
